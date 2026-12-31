@@ -1,6 +1,24 @@
-# 💫 About Me:
-🔭 I'm currently working on<br><br>A multi-collaborative interaction web application using modern web technologies.<br>Exploring databases and backend systems with Firebase and Supabase.<br>Experimenting with AI tools and how they can be integrated into real-world projects.<br>Sharpening my skills through hackathons and side projects.<br><br>🤝 I'm looking to collaborate on<br>Web applications that need real-time features and collaborative functionality.<br>AI-driven tools or apps where I can contribute to problem-solving and integration.<br>Open-source projects involving Python, C++, web dev, or backend systems.<br><br>🌱 I'm currently learning<br>Backend development (Firebase, Supabase, APIs).<br>Practical database design and integration.<br>Basic JavaScript and frontend frameworks.<br>How to leverage AI tools for productivity and innovation.<br><br>💬 Ask me about<br>Building portfolio websites and API-based projects like my Python Weather App.<br>Basics of databases, backend systems, and real-time apps.<br>Hackathon experiences, robotics competitions, and my creative coding journey.<br><br>🙋‍♂️ I'm looking for help with<br>Best practices in scalable backend development.<br>Exploring AI integration in web applications.<br>Getting started with larger open-source contributions.<br><br>⚡ Fun fact<br>When I’m not coding seriously, I vibe-code—building fun little projects just for the flow. I’ve learned some of my best lessons while “just messing around” with code.
+# Parth Jakar
 
+**Frontend developer and presentation designer · Indore, India**
+
+I turn Figma designs into responsive React pages and build dashboards that help teams act on complex information. I also design editable PowerPoint and Canva decks for sales, sponsorships and training.
+
+[Portfolio](https://parthx23.github.io/) · [Project samples (PDF)](https://parthx23.github.io/Parth-Jakar-Projects.pdf?v=8) · [Presentation samples (PDF)](https://parthx23.github.io/Parth-Jakar-Presentations.pdf?v=4) · [Résumé](https://parthx23.github.io/Parth-Jakar-Resume.pdf?v=7)
+
+## Selected work
+
+| Project | What you can explore |
+| --- | --- |
+| SafeTrack | A [tourist app](https://safetrack-tourist-parthx23.vercel.app/) for zone warnings and digital IDs, paired with a [staff portal](https://safetrack-authority-parthx23.vercel.app/) for incident review |
+| [SATYA FLOW](https://github.com/Parthx23/TRACR) | [Network map](https://parthx23.github.io/assets/projects/satya.png) and [wallet tracing](https://parthx23.github.io/assets/projects/satya-wallet.png) in a Next.js investigation dashboard |
+| [SoLo Lab](https://github.com/Parthx23/My-SoLo-repo) | [Simulation studio](https://parthx23.github.io/assets/projects/solo.png) for previewing robot-arm pickups |
+| [SWASTHYA-FLOW](https://swasthqueuee.vercel.app/) | Outpatient queue updates across reception, doctors and patient displays |
+| [Afterimage](https://github.com/Parthx23/afterimage-royale) | A multiplayer browser game with private rooms and WebSockets |
+
+## Available for paid freelance projects
+
+[Send a brief](https://parthx23.github.io/#contact) with your Figma link, a sample slide or a short description of the problem. Include your deadline and I’ll suggest a first deliverable and a fixed price.
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/arK5u8Cy) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/parthjkr) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/parthjakar) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/kookkieejkr) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:parthjaakar2006@gmail.com) 
